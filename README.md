@@ -1,6 +1,6 @@
 <img width="894" height="652" alt="Screenshot 2026-12-05 133004" src="https://github.com/user-attachments/assets/b0a637f2-a4b8-429c-8e8f-486b82ce71ef" />
 
-# Jett-Ryker & Crew
+# Jett Ryker & Crew
 Jett Ryker & Crew is a companion and crew mod for the game Starfield. 
 
 ## Status
