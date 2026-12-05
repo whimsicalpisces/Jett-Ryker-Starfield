@@ -21,3 +21,7 @@ In development. Planned release: 2027.
 - Compatibility patches are welcome.
 - Do not reupload or modify Jett's files on any site or platform, including other mod sites, Bethesda.net, or console platforms.
 - Console versions are planned and will only be released by me or someone I've given explicit written permission.
+
+## Learn More
+
+[Visit the Jett Ryker & Crew website](jettryker.com)
