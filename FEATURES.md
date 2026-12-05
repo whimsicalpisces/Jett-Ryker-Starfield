@@ -71,19 +71,23 @@ Some things are not listed to prevent spoilers.
 - Marksmanship, rank 3
 - Particle Beams, rank 2
 
-Maverick's Crew Skills
+<img width="1014" height="477" alt="Screenshot 2026-12-05 133138" src="https://github.com/user-attachments/assets/5900596e-7e56-47c4-b2fc-9236039b20ae" />
+
+## Maverick's Crew Skills
 - Starship Engineering, rank 4
-- Crew Shields, rank 3
-- EM weapons, rank 2
+- Shield Systems, rank 3
+- EM Weapon Systems, rank 2
 - Scavenging, rank 1
 
-Emilee Crew Skills
+<img width="2235" height="1217" alt="Screenshot 2026-07-08 200353" src="https://github.com/user-attachments/assets/8a05cbdc-5c23-47f3-9fda-c0f8f4799f5b" />
+
+## Emilee Crew Skills
 - Astrodynamics, rank 4
 - Robotics, rank 3
 - Energy weapons, rank 2
 - Medicine, rank 1
 
-Pik Crew Skills
+## Pik Crew Skills
 - Theft, rank 4
 - Leadership, rank 2
 - Payloads, rank 2
