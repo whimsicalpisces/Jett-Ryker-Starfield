@@ -1,2 +1,18 @@
 # Jett-Ryker-Starfield
-Jett Ryker &amp; Crew is a companion and crew mod for the game Starfield. 
+Jett Ryker & Crew is a companion and crew mod for the game Starfield. 
+
+## Status
+In development. Planned release: 2027.
+
+## Core Features
+- Runs on the base game companion framework
+- Two personal quests
+- Side quests
+- Deep backstory and secrets about his past that you help him unlock
+- Lots of personal questions that appear dynamically based on affinity and/or quest events or location
+- Lots of custom scenes before and/or after certain events (on top of the Wants To Talk events in the base game)
+- Custom Starborn foreknowledge for the player
+- Jett uses player pronouns for lines that have pronouns
+- Interjections, custom topics, vehicle lines, comment triggers, greetings, combat, and detection lines (like Constellation companions have)
+
+[See more features and details](FEATURES.md)
