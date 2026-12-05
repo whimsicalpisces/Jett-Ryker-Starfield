@@ -16,3 +16,8 @@ In development. Planned release: 2027.
 - Interjections, custom topics, vehicle lines, comment triggers, greetings, combat, and detection lines (like Constellation companions have)
 
 [See more features and details](FEATURES.md)
+
+## Permissions
+- Compatibility patches are welcome.
+- Do not reupload or modify Jett's files on any site or platform, including other mod sites, Bethesda.net, or console platforms.
+- Console versions are planned and will only be released by me or someone I've given explicit written permission.
