@@ -24,4 +24,4 @@ In development. Planned release: 2027.
 
 ## Learn More
 
-[Visit the Jett Ryker & Crew website]([jettryker.com](https://jettryker.com/))
+[Visit the Jett Ryker & Crew website]([jettryker.com](https://jettryker.com/)
